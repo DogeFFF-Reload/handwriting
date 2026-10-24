@@ -1,0 +1,16 @@
+{
+  "kind": "function",
+  "line_id": "L1",
+  "revision": 4,
+  "latex": "f(x)=x^3-5x",
+  "function": {
+    "terms": [
+      { "coef": 1, "pow": 3 },
+      { "coef": -5, "pow": 1 }
+    ],
+    "params": [
+      { "name": "a", "value": 1, "min": -3, "max": 3 },
+      { "name": "b", "value": 5, "min": -5, "max": 5 }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "mode": "function",
+  "line_id": "L1",
+  "revision": 7,
+  "trigger": "pause",
+  "region": { "x": 40, "y": 120, "w": 420, "h": 90, "scale": 2 },
+  "image": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
+  "strokes": [
+    { "id": "s1", "points": [[52.1, 132.2, 0.000, 0.66], [53.0, 141.4, 0.008, 0.62]] },
+    { "id": "s9", "points": [[301.5, 150.0, 0.000, 0.58], [309.2, 151.1, 0.011, 0.60]] }
+  ],
+  "removed_stroke_ids": ["s8"],
+  "context": {}
+}

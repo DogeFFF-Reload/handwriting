@@ -1,0 +1,17 @@
+{
+  "kind": "function",
+  "line_id": "L1",
+  "revision": 9,
+  "latex": "f(x)=x^3-3x",
+  "function": {
+    "terms": [
+      { "param": "a", "pow": 3, "sign": 1 },
+      { "param": "b", "pow": 1, "sign": -1 }
+    ],
+    "params": [
+      { "name": "a", "value": 1, "min": -3, "max": 3 },
+      { "name": "b", "value": 3, "min": -5, "max": 5 }
+    ],
+    "viewport": { "x_min": -3, "x_max": 3, "y_min": -5, "y_max": 5 }
+  }
+}

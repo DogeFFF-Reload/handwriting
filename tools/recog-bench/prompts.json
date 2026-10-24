@@ -1,0 +1,11 @@
+{
+  "_note": "识别提示词。Server 的 DashScope.recognitionPrompt / modeHint 必须和这里一字不差（ServerCoreTests 会核对），实测才能代表上线后的效果。",
+  "recognition": "图片里是学生手写的一行数学式。只输出这一行的 LaTeX：不要解释，不要加 $ 或 \\[ \\]，省略的乘号不要补，导数写成 f'(x)。看不清就只输出空行。",
+  "mode_hints": {
+    "function": "这一行是函数表达式，形如 f(x)=x^3-3x。",
+    "derivative": "这一行是求导结果，形如 f'(x)=3x^2-3。",
+    "matrix": "这是矩阵运算，矩阵用 \\begin{pmatrix} 写。",
+    "integral": "这一行是积分，形如 \\int x^2\\,dx=\\frac{x^3}{3}+C。",
+    "geometry": "这是几何草图。"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_note": "黄金路径的识别回放脚本。按行号取行；erase_passes 是该行被擦过几轮（连续的擦除算一轮）；在该轮里取 min_strokes 不超过当前笔画数的最后一步。笔画数要在彩排时按真实写法重录：打开 Server 的 record 模式跑一遍黄金路径，或手工改这里的数字。",
+  "lines": {
+    "L1": [
+      { "erase_passes": 0, "steps": [
+        { "min_strokes": 1,  "latex": "f" },
+        { "min_strokes": 8,  "latex": "f(x)=" },
+        { "min_strokes": 11, "latex": "f(x)=x^3" },
+        { "min_strokes": 16, "latex": "f(x)=x^3-5x" }
+      ] },
+      { "erase_passes": 1, "steps": [
+        { "min_strokes": 0,  "latex": "f(x)=x^3-x" },
+        { "min_strokes": 15, "latex": "f(x)=x^3-3x" }
+      ] }
+    ],
+    "L2": [
+      { "erase_passes": 0, "steps": [
+        { "min_strokes": 1,  "latex": "f'" },
+        { "min_strokes": 9,  "latex": "f'(x)=" },
+        { "min_strokes": 13, "latex": "f'(x)=3x^2" },
+        { "min_strokes": 17, "latex": "f'(x)=3x^2-3x" }
+      ] },
+      { "erase_passes": 1, "steps": [
+        { "min_strokes": 0,  "latex": "f'(x)=3x^2" },
+        { "min_strokes": 15, "latex": "f'(x)=3x^2-3" }
+      ] }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+.build/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+DerivedData/
+__pycache__/
+tools/recog-bench/results.csv
+tools/recog-bench/shots/
+tools/recog-bench/myscript.csv
+.DS_Store
+
+# 识别 App 是独立仓库 DogeFFF-Reload/handwriting-recognize
+handwriting-recognize/

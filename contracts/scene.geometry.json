@@ -1,0 +1,22 @@
+{
+  "kind": "geometry",
+  "line_id": "L3",
+  "revision": 12,
+  "geometry": {
+    "points": [
+      { "id": "A", "x": 220, "y": 560 },
+      { "id": "B", "x": 120, "y": 760 },
+      { "id": "C", "x": 400, "y": 740 },
+      { "id": "M" }
+    ],
+    "objects": [
+      { "type": "segment", "id": "AB", "points": ["A", "B"] },
+      { "type": "segment", "id": "BC", "points": ["B", "C"] },
+      { "type": "segment", "id": "CA", "points": ["C", "A"] },
+      { "type": "segment", "id": "AM", "points": ["A", "M"], "role": "median" }
+    ],
+    "relations": [
+      { "type": "midpoint", "of": ["B", "C"], "point": "M" }
+    ]
+  }
+}

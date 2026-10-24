@@ -1,0 +1,68 @@
+{
+  "_note": "errors[].kind 的取值。P4 的 MathEngine 只输出这里列出的码；P3 的说明模板按码生成 explanation。新增码要两边同时改，并补上 example。",
+  "codes": [
+    {
+      "kind": "wrong_term",
+      "mode": "derivative",
+      "meaning": "某一项求导结果不对（系数和次数都可能错）",
+      "example": { "wrong_latex": "-3x", "expected_latex": "-3" },
+      "explanation": "x 求导得 1，所以 −3x 求导后是 −3。"
+    },
+    {
+      "kind": "wrong_coefficient",
+      "mode": "derivative",
+      "meaning": "次数对了，系数没乘上原来的次数",
+      "example": { "wrong_latex": "x^2", "expected_latex": "3x^2" },
+      "explanation": "x³ 求导得 3x²，系数要乘上原来的次数 3，所以 x³ 求导后是 3x²。"
+    },
+    {
+      "kind": "wrong_power",
+      "mode": "derivative",
+      "meaning": "系数对了，次数没有减 1",
+      "example": { "wrong_latex": "3x^3", "expected_latex": "3x^2" },
+      "explanation": "求导后 x 的次数要减 1，所以 x³ 求导后是 3x²。"
+    },
+    {
+      "kind": "wrong_sign",
+      "mode": "derivative",
+      "meaning": "只有符号写反",
+      "example": { "wrong_latex": "+3", "expected_latex": "-3" },
+      "explanation": "符号要跟着原来的项走，这一项应为 −3。"
+    },
+    {
+      "kind": "missing_term",
+      "mode": "derivative",
+      "meaning": "漏写了一项；wrong_latex 为空，bbox 指向该行末尾",
+      "example": { "wrong_latex": "", "expected_latex": "-3" },
+      "explanation": "还少一项：−3x 求导后是 −3。"
+    },
+    {
+      "kind": "extra_term",
+      "mode": "derivative",
+      "meaning": "多写了一项；expected_latex 为空",
+      "example": { "wrong_latex": "+5", "expected_latex": "" },
+      "explanation": "常数求导得 0，所以 +5 这一项应该去掉。"
+    },
+    {
+      "kind": "wrong_entry",
+      "mode": "matrix",
+      "meaning": "矩阵某个元素算错",
+      "example": { "wrong_latex": "10", "expected_latex": "11" },
+      "explanation": "这个位置是对应行乘对应列再相加，应为 11。"
+    },
+    {
+      "kind": "missing_constant",
+      "mode": "integral",
+      "meaning": "不定积分漏了 +C",
+      "example": { "wrong_latex": "\\frac{x^3}{3}", "expected_latex": "\\frac{x^3}{3}+C" },
+      "explanation": "不定积分最后要加上常数 C。"
+    },
+    {
+      "kind": "wrong_antiderivative",
+      "mode": "integral",
+      "meaning": "原函数求导回不到被积函数",
+      "example": { "wrong_latex": "x^3", "expected_latex": "\\frac{x^3}{3}" },
+      "explanation": "把 x³ 求导得 3x²，回不到被积函数，应为 x³/3。"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "line_id": "L2",
+  "revision": 3,
+  "ok": false,
+  "feedback_mode": "socratic",
+  "errors": [ {
+    "kind": "wrong_term",
+    "wrong_latex": "-3x",
+    "bbox": [318, 336, 372, 380]
+  } ],
+  "explanation": "x 这一项求导后，还会剩下 x 吗？",
+  "hint_url": "/hint/7f3b"
+}
